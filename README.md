@@ -21,4 +21,8 @@
 ---
 [![](https://komarev.com/ghpvc/?username=ahujakaran188-boop&icon=0&color=0)](https://visitcount.itsvg.in)
 
+
+![snake gif](https://github.com/ahujakaran188-boop/ahujakaran188-boop/blob/output/github-snake-dark.svg)
+
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># KARAN-AHUJA
